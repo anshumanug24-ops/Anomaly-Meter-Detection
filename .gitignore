@@ -1,0 +1,13 @@
+# Local input data and generated outputs
+/data/*
+!/data/.gitkeep
+
+# Generated model artifacts
+/models/*
+!/models/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
